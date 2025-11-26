@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        form{
+            margin: 50px;
+            background-color: aquamarine;
+            color: blue;
+            display: flex;
+            flex-direction: column;
+            width: 200px;
+            height: 300px;
+        }
+        form input{
+            padding-bottom: 10px;
+            margin:10px  10px;
+
+        }
+        button{
+            padding-bottom: 10px;
+            margin:10px  10px;
+        }
+        nav{
+    display: flex;
+    content:icon;
+    justify-content: space-around;
+    background-color: rgb(69, 14, 0);
+    color: rgb(227, 227, 238);
+    width: 100%;
+}
+nav a{
+    text-decoration: none;
+    padding: 10px 10px;
+    color: rgb(227, 227, 238);
+    
+}
+    </style>
+    <title>Document</title>
+
+</head>
+<body>
+     <nav>
+            <a href="#">Home</a>
+            <a href="./pages/about.html">About</a>
+            <a href="./pages/project.html">Project</a>
+            <a href="./pages/contact.html">Contact</a>
+        </nav>
+    <p>contact page</p>
+    <form action="">
+          <input type="text" id="name" placeholder="Enter your name" required>
+          
+          <input type="email" placeholder="Enter your email" required >
+          <input type="phone" placeholder="Enter your number" required >
+          
+          <input type="textarea" placeholder="Remark" required >
+          
+         
+<button>submit</button>
+    </form>
+</body>
+</html>

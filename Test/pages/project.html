@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <style>
+        *{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    display: flex;
+    content:icon;
+    justify-content: space-around;
+    background-color: rgb(69, 14, 0);
+    color: rgb(227, 227, 238);
+    width: 100%;
+}
+nav a{
+    text-decoration: none;
+    padding: 10px 10px;
+    color: rgb(227, 227, 238);
+    
+}
+body{
+    background-color: bisque;
+}
+@media(max-width:600px){
+    nav {
+        width: 600px;
+    }
+    nav{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: rgb(253, 163, 163);
+    color: rgb(239, 72, 205);
+
+}
+
+}
+    </style>
+</head>
+<body>
+     <nav>
+            <a href="#">Home</a>
+            <a href="./pages/about.html">About</a>
+            <a href="./pages/project.html">Project</a>
+            <a href="./pages/contact.html">Contact</a>
+        </nav>
+    <p>Product page</p>
+</body>
+</html>

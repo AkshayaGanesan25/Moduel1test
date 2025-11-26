@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+nav{
+    display: flex;
+    content:icon;
+    justify-content: space-around;
+    background-color: blanchedalmond;
+    color: blue;
+    width: 100%;
+}
+nav a{
+    text-decoration: none;
+    padding: 10px 10px;
+    
+}
+@media(max-width:600px){
+    nav {
+        width: 600px;
+    }
+    nav{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-color: rgb(253, 163, 163);
+    color: rgb(239, 72, 205);
+
+}
+
+}

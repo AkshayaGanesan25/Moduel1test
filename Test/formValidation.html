@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Validation</title>
+</head>
+<body>
+    <div>
+        <form id="form">
+            <input type="text" id="name" placeholder="Enter your name">
+            <p id="nameer" style="color:red;"></p>
+
+            <input type="email" id="email" placeholder="Enter your email">
+            <p id="emailer" style="color:red;"></p>
+
+            <input type="password" id="password" placeholder="Enter Password">
+            <p id="pswer" style="color:red;"></p>
+
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+<script>
+    const username = document.getElementById("name");
+    const email = document.getElementById("email");
+    const password = document.getElementById("password");
+    const form = document.getElementById("form");
+
+    const emailpt = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    form.addEventListener("submit", (e) => {
+        e.preventDefault();
+        let valid = true;
+
+        
+        if (username.value.trim() === "") {
+            document.getElementById("nameer").innerHTML = "Please enter your name";
+            valid = false;
+        } else {
+            document.getElementById("nameer").innerHTML = "";
+        }
+
+        
+        if (!emailpt.test(email.value.trim())) {
+            document.getElementById("emailer").innerHTML = "Enter a valid email";
+            valid = false;
+        } else {
+            document.getElementById("emailer").innerHTML = "";
+        }
+
+        if (password.value.trim() === "") {
+            document.getElementById("pswer").innerHTML = "Please enter your password";
+            valid = false;
+        } else {
+            document.getElementById("pswer").innerHTML = "";
+        }
+
+       
+    });
+</script>
+
+</body>
+</html>
